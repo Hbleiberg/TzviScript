@@ -6,6 +6,8 @@ A font family of classroom-ready Hebrew fonts
 
 Eight matching block-print fonts for teaching Hebrew handwriting. All have vowels (nikkud) and trope marks.
 
+![The opening words of Bereshit, with vowels and trope, in each of the eight TzviScript Block fonts](images/tzviscript-block-preview.png)
+
 | Font | What it shows | File |
 |---|---|---|
 | Solid | Plain solid letters | [`TzviScript-Block-Solid.ttf`](fonts/block/TzviScript-Block-Solid.ttf) |

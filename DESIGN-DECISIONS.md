@@ -95,7 +95,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 **Decided**
 
 - **Adding trope must not throw off the nikkud.** Harrison reported this problem on December 26, 2026.
-- Adding a meteg should not move the vowel either. The published fonts don't do this yet (see the known exception below).
+- Meteg (silluq) is different: it **should** move the vowel. The two sit side by side, centered under the letter as a pair.
 - Trope placement is checked against a proven trope font, not judged by eye alone.
 
 **Working detail**
@@ -108,7 +108,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 - Pashta, telisha qetana, segol and zinor (U+05AE) go above, at the left edge. The other zarqa character (U+0598) is centered.
 - The reference was Taamey David CLM, cross-checked with Taamey Ashkenaz. They were used for placement only. The marks themselves were drawn to match TzviScript's vowels.
 
-**Known exception, to be fixed:** in Block 1.004 and Cursive 1.001, meteg (silluq) moves the vowel about 39 units, because the Font Maker centers those two as a pair.
+**Working detail for meteg:** the vowel moves about 39 units to make room. This is the Font Maker's normal behavior, so leave it as it is.
 
 **Tested in the published files:** in all 16 fonts, no vowel moved in any of the 8,910 letter, vowel and trope combinations tried in each.
 
@@ -220,7 +220,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 
 ## Checklist before exporting
 
-1. Type every letter with a vowel, then add trope. The vowel should not move.
+1. Type every letter with a vowel, then add trope. The vowel should not move, except when the mark is a meteg.
 2. Look hardest at ך, ן, ף, ק, י and ל, where marks have the least room.
 3. Check trope above the letter next to a holam, a shin dot and a sin dot.
 4. Check the dagesh on every letter, alone and with a vowel.

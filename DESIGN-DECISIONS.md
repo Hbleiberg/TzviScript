@@ -1,6 +1,6 @@
 # TzviScript design decisions
 
-A record of the choices behind the TzviScript fonts, for anyone changing them later. It covers Block version 1.004 and Cursive version 1.001 (December 2026).
+A record of the choices behind the TzviScript fonts, for anyone changing them later. It covers Block version 1.005 and Cursive version 1.002 (December 2026).
 
 - **Decided** means Harrison asked for it or approved it. Don't change it without checking with him.
 - **Working detail** means it was chosen while building, to carry out a decision. It can change if the decision still holds.
@@ -28,7 +28,9 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 
 | Letter | Where the vowel goes |
 |:-:|---|
-| ד, ר, ו, י | Centered under the vertical line |
+| ב | Directly under the dagesh, ignoring the foot that sticks out. The same with or without a dagesh |
+| ו, י | Centered under the vertical line |
+| ד, ר | Narrow vowels (such as שְׁוָא and חִירִיק) centered under the vertical line. Wide vowels (such as צֵירֵי, סֶגּוֹל, קָמַץ and פַּתַח) end at the right edge of the line, so they don't hang past it |
 | ע | Centered between the two lines |
 | ך (Block) | Raised into the open space beside the stem |
 | ף (Block) | Raised under the tongue, beside the stem |
@@ -37,6 +39,9 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 
 - א and ת follow the ע rule: vowels are centered between the feet or legs.
 - Under ק, vowels sit to the right of the long leg. Under ן, they sit to the left of the stem.
+- Under cursive ן, wide vowels sit 30 units farther left than narrow ones, so they clear the stem.
+- Trope under a vowel stays centered on that vowel, so it moves with it.
+- **Before exporting again from the Font Maker:** the vowel positions for ב, ד, ר and cursive ן in Block 1.005 and Cursive 1.002 were set in the exported font files. The saved Font Maker projects still have the older positions. Update the projects first, or a new export will undo them.
 - In cursive, ך and ף have a different shape, so their vowels stay at the normal level.
 - Vowels hang from 45 units below the baseline. In the stroke guide fonts it is 120, to clear the arrows.
 
@@ -224,14 +229,14 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 2. Look hardest at ך, ן, ף, ק, י and ל, where marks have the least room.
 3. Check trope above the letter next to a holam, a shin dot and a sin dot.
 4. Check the dagesh on every letter, alone and with a vowel.
-5. Read these words: יִשְׂרָאֵל, חֹשֶׁךְ, שָׁלֹשׁ, יַעֲשֹׂה, וֶרֶד, יְבָרְכֶךָּ, חַיִּים.
+5. Read these words: בְּרֵאשִׁית, דֶּרֶךְ, יִשְׂרָאֵל, חֹשֶׁךְ, שָׁלֹשׁ, יַעֲשֹׂה, וֶרֶד, יְבָרְכֶךָּ, חַיִּים.
 6. In stroke guide fonts, check that numbers, arrows, dots and holams don't touch.
 7. In lined fonts, check that all three lines run unbroken through a whole sentence.
 8. Make the same change in the other fonts in the family.
 
 ## Exact positions
 
-These are read from the published fonts. Each pair is x, y in font units: x from the left edge of the letter's space, y up from the baseline. Vowels hang from their point, holam and trope sit on theirs, and the dagesh is centered on its point. "Trope above" is for the centered marks.
+These are read from the published fonts. Each pair is x, y in font units: x from the left edge of the letter's space, y up from the baseline. Vowels hang from their point, holam and trope sit on theirs, and the dagesh is centered on its point. "Trope above" is for the centered marks. For ד, ר and cursive ן, "Vowel below" is the point for narrow vowels; wide ones sit farther left, as described above.
 
 The lined and trace fonts start from these, but some marks and widths differ. Don't copy block numbers onto cursive letters. Use the rules above instead.
 
@@ -241,7 +246,7 @@ The lined and trace fonts start from these, but some marks and widths differ. Do
 | Letter | Vowel below | Holam | Dagesh | Trope above | Width |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | א | 378, -45 | 22, 640 | 322, 95 | 332, 640 | 703 |
-| ב | 356, -45 | 22, 640 | 281, 300 | 356, 640 | 751 |
+| ב | 281, -45 | 22, 640 | 281, 300 | 356, 640 | 751 |
 | ג | 233, -45 | 22, 640 | 165, 345 | 233, 640 | 505 |
 | ד | 476, -45 | 22, 640 | 245, 300 | 329, 640 | 698 |
 | ה | 330, -45 | 22, 640 | 330, 330 | 330, 640 | 700 |
@@ -278,7 +283,7 @@ Center of the dot on שׁ: 628, 674. On שׂ: 30, 674.
 | Letter | Vowel below | Holam | Dagesh | Trope above | Width |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | א | 378, -120 | 22, 668 | 390, 75 | 332, 690 | 752 |
-| ב | 444, -120 | 110, 696 | 369, 300 | 444, 690 | 850 |
+| ב | 369, -120 | 110, 696 | 369, 300 | 444, 690 | 850 |
 | ג | 279, -120 | 68, 701 | 202, 384 | 279, 690 | 579 |
 | ד | 476, -120 | 22, 694 | 245, 300 | 329, 690 | 747 |
 | ה | 330, -120 | 22, 696 | 330, 330 | 330, 690 | 807 |
@@ -315,7 +320,7 @@ Center of the dot on שׁ: 768, 674. On שׂ: 170, 674.
 | Letter | Vowel below | Holam | Dagesh | Trope above | Width |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | א | 357, -45 | 65, 640 | 435, 300 | 357, 640 | 690 |
-| ב | 275, -45 | 29, 640 | 254, 393 | 275, 640 | 579 |
+| ב | 254, -45 | 29, 640 | 254, 393 | 275, 640 | 579 |
 | ג | 199, -45 | 220, 640 | 210, 194 | 272, 640 | 398 |
 | ד | 449, -45 | 7, 640 | 294, 134 | 284, 640 | 562 |
 | ה | 378, -45 | 19, 640 | 161, 155 | 265, 640 | 569 |
@@ -352,7 +357,7 @@ Center of the dot on שׁ: 462, 674. On שׂ: 178, 674.
 | Letter | Vowel below | Holam | Dagesh | Trope above | Width |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | א | 476, -120 | 184, 764 | 554, 300 | 476, 690 | 854 |
-| ב | 395, -120 | 149, 690 | 374, 393 | 395, 690 | 775 |
+| ב | 374, -120 | 149, 690 | 374, 393 | 395, 690 | 775 |
 | ג | 302, -120 | 323, 668 | 313, 194 | 375, 690 | 538 |
 | ד | 529, -120 | 87, 690 | 374, 134 | 364, 690 | 723 |
 | ה | 469, -120 | 110, 690 | 252, 155 | 356, 690 | 743 |

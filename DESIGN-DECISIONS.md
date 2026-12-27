@@ -1,6 +1,6 @@
 # TzviScript design decisions
 
-A record of the choices behind the TzviScript fonts, for anyone changing them later. It covers Block version 1.005 and Cursive version 1.002 (December 2026).
+A record of the choices behind the TzviScript fonts, for anyone changing them later. It covers Block version 1.006 and Cursive version 1.003 (December 2026).
 
 - **Decided** means Harrison asked for it or approved it. Don't change it without checking with him.
 - **Working detail** means it was chosen while building, to carry out a decision. It can change if the decision still holds.
@@ -41,7 +41,8 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 - Under ק, vowels sit to the right of the long leg. Under ן, they sit to the left of the stem.
 - Under cursive ן, wide vowels sit 30 units farther left than narrow ones, so they clear the stem.
 - Trope under a vowel stays centered on that vowel, so it moves with it.
-- **Before exporting again from the Font Maker:** the vowel positions for ב, ד, ר and cursive ן in Block 1.005 and Cursive 1.002 were set in the exported font files. The saved Font Maker projects still have the older positions. Update the projects first, or a new export will undo them.
+- **Before exporting again from the Font Maker:** the vowel positions for ב, ד, ר and cursive ן, the holam on cursive ל, and the order described in the next point were set in the exported font files (Block 1.006, Cursive 1.003). The saved Font Maker projects still have the older settings, so a new export will undo them.
+- **Kerning comes before the marks** in the font's positioning rules. With the marks first, an iPhone showed the holam on ל pushed into the neck in אֱלֹהִים: the kerning moved the letter, but not its mark.
 - In cursive, ך and ף have a different shape, so their vowels stay at the normal level.
 - Vowels hang from 45 units below the baseline. In the stroke guide fonts it is 120, to clear the arrows.
 
@@ -55,6 +56,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 **Working detail**
 
 - On לֹ in Block, it sits beside the top of the tall neck.
+- On לֹ in the cursive fonts without stroke guides, it clears the neck by about 41 units, the same as on other letters.
 - On שֹׂ, it sits above and to the left of the sin dot, so the two dots make a diagonal.
 - In the stroke guide fonts, it is raised where needed to clear a start dot, arrow or number.
 
@@ -229,7 +231,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 2. Look hardest at ך, ן, ף, ק, י and ל, where marks have the least room.
 3. Check trope above the letter next to a holam, a shin dot and a sin dot.
 4. Check the dagesh on every letter, alone and with a vowel.
-5. Read these words: בְּרֵאשִׁית, דֶּרֶךְ, יִשְׂרָאֵל, חֹשֶׁךְ, שָׁלֹשׁ, יַעֲשֹׂה, וֶרֶד, יְבָרְכֶךָּ, חַיִּים.
+5. Read these words, on an iPhone or iPad as well as a computer: בְּרֵאשִׁית, אֱלֹהִים, דֶּרֶךְ, יִשְׂרָאֵל, חֹשֶׁךְ, שָׁלֹשׁ, יַעֲשֹׂה, וֶרֶד, יְבָרְכֶךָּ, חַיִּים.
 6. In stroke guide fonts, check that numbers, arrows, dots and holams don't touch.
 7. In lined fonts, check that all three lines run unbroken through a whole sentence.
 8. Make the same change in the other fonts in the family.
@@ -331,7 +333,7 @@ Center of the dot on שׁ: 768, 674. On שׂ: 170, 674.
 | י | 91, -45 | 47, 640 | 11, 445 | 91, 640 | 181 |
 | כ | 264, -45 | 18, 640 | 253, 300 | 243, 642 | 556 |
 | ך | 327, -45 | 22, 640 | 257, 300 | 247, 640 | 548 |
-| ל | 169, -45 | 195, 640 | 169, 145 | 381, 854 | 390 |
+| ל | 169, -45 | 173, 640 | 169, 145 | 381, 854 | 390 |
 | מ | 315, -45 | 64, 640 | 387, 434 | 315, 640 | 638 |
 | ם | 278, -45 | 22, 640 | 283, 300 | 278, 640 | 585 |
 | נ | 177, -45 | 239, 640 | 151, 279 | 270, 640 | 402 |

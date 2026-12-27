@@ -5,7 +5,7 @@ A record of the choices behind the TzviScript fonts, for anyone changing them la
 - **Decided** means Harrison asked for it or approved it. Don't change it without checking with him.
 - **Working detail** means it was chosen while building, to carry out a decision. It can change if the decision still holds.
 
-Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [Stroke guides](#stroke-guides) · [Letter shapes](#letter-shapes) · [Writing lines](#writing-lines) · [Trace fonts](#trace-fonts) · [Spacing](#spacing-and-kerning) · [Checklist](#checklist-before-exporting) · [Open questions](#open-questions) · [Exact positions](#exact-positions)
+Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [Stroke guides](#stroke-guides) · [Letter shapes](#letter-shapes) · [Writing lines](#writing-lines) · [Trace fonts](#trace-fonts) · [Spacing](#spacing-and-kerning) · [Checklist](#checklist-before-exporting) · [Exact positions](#exact-positions)
 
 ## Priorities
 
@@ -95,6 +95,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 **Decided**
 
 - **Adding trope must not throw off the nikkud.** Harrison reported this problem on December 26, 2026.
+- Adding a meteg should not move the vowel either. The published fonts don't do this yet (see the known exception below).
 - Trope placement is checked against a proven trope font, not judged by eye alone.
 
 **Working detail**
@@ -107,7 +108,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 - Pashta, telisha qetana, segol and zinor (U+05AE) go above, at the left edge. The other zarqa character (U+0598) is centered.
 - The reference was Taamey David CLM, cross-checked with Taamey Ashkenaz. They were used for placement only. The marks themselves were drawn to match TzviScript's vowels.
 
-**Known exception:** meteg (silluq) moves the vowel about 39 units, because the Font Maker centers those two as a pair.
+**Known exception, to be fixed:** in Block 1.004 and Cursive 1.001, meteg (silluq) moves the vowel about 39 units, because the Font Maker centers those two as a pair.
 
 **Tested in the published files:** in all 16 fonts, no vowel moved in any of the 8,910 letter, vowel and trope combinations tried in each.
 
@@ -135,6 +136,7 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 - Block ל and ט are one stroke each. They keep more than one arrow, to show the path.
 - The second stroke of block א goes up, starting where the right arm meets the diagonal.
 - Cursive א is two strokes.
+- The arrow on cursive ל stops partway up the stem. It does not continue over the tip.
 - Cursive ש starts at the left, where the crossbar meets the curve. It goes along the crossbar, over the top, down the left side and out to the bottom right.
 
 **Working detail**
@@ -197,11 +199,11 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 
 - The main strokes are dotted so students can trace them. Writing lines and stroke guides stay solid.
 - The nikkud is dotted too.
+- Trope marks stay solid.
 
 **Working detail**
 
 - The writing lines break around the dotted letters, with a gap of about 35 units.
-- Trope marks are still solid. See [Open questions](#open-questions).
 
 ## Spacing and kerning
 
@@ -226,12 +228,6 @@ Contents: [Priorities](#priorities) · [Nikkud](#nikkud) · [Trope](#trope) · [
 6. In stroke guide fonts, check that numbers, arrows, dots and holams don't touch.
 7. In lined fonts, check that all three lines run unbroken through a whole sentence.
 8. Make the same change in the other fonts in the family.
-
-## Open questions
-
-- Should the trope marks in the trace fonts be dotted, like the letters and vowels?
-- Should the arrow on cursive ל continue over the new tip? It stops partway up the stem.
-- Can the Font Maker keep the vowel still when a meteg is added?
 
 ## Exact positions
 

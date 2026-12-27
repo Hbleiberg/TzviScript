@@ -38,4 +38,6 @@ Eight matching cursive (script) fonts for teaching Hebrew handwriting. All have 
 
 Preview and download them on IvritSuite, on the [Hebrew fonts page](https://ivritsuite.com/resources.html?view=fonts).
 
+Changing the fonts? Start with the [design decisions](DESIGN-DECISIONS.md): nikkud, trope, stroke order, letter shapes and spacing.
+
 Made with the [IvritSuite Hebrew Font Maker](https://ivritsuite.com/Hebrew_Font_Maker.html). Free under the SIL Open Font License 1.1 ([Block](fonts/block/LICENSE.txt), [Cursive](fonts/cursive/LICENSE.txt)).
